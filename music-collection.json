@@ -1,8 +1,33 @@
 {
   "username": "cesarmejias",
-  "syncedAt": "2026-12-02T13:26:38.985Z",
-  "total": 5298,
+  "syncedAt": "2026-12-03T17:43:01.798Z",
+  "total": 5299,
   "albums": [
+    {
+      "id": "12236822",
+      "title": "Cuestión De Suerte",
+      "artist": "Mama",
+      "year": "2026",
+      "cover": "https://clzmusic.r.sizr.io/discogs/md/2x/da/da_39220581_0_CuestinDeSuerte.jpg",
+      "genres": [
+        "Pop",
+        "Rock"
+      ],
+      "styles": [],
+      "moods": [],
+      "format": "CD",
+      "edition": "Rock Indiana",
+      "addedAt": null,
+      "detailCheckedAt": "2026-12-03T17:42:38.898Z",
+      "metadataQuality": {
+        "level": "partial",
+        "missing": [
+          "styles",
+          "moods",
+          "addedAt"
+        ]
+      }
+    },
     {
       "id": "12223115",
       "title": "Puzzles y Dragones no están hechos para este mundo",
@@ -5091,7 +5116,7 @@
       "format": null,
       "edition": "Meritorio Records",
       "addedAt": null,
-      "detailCheckedAt": "2026-12-02T13:26:10.830Z",
+      "detailCheckedAt": "2026-12-03T17:42:38.898Z",
       "metadataQuality": {
         "level": "partial",
         "missing": [
@@ -10848,7 +10873,7 @@
       "format": null,
       "edition": "Discos Centeneros",
       "addedAt": null,
-      "detailCheckedAt": "2026-12-02T13:26:10.830Z",
+      "detailCheckedAt": "2026-12-03T17:42:38.898Z",
       "metadataQuality": {
         "level": "partial",
         "missing": [
@@ -18269,7 +18294,7 @@
       "format": null,
       "edition": null,
       "addedAt": null,
-      "detailCheckedAt": "2026-12-02T13:26:10.830Z",
+      "detailCheckedAt": "2026-12-03T17:42:38.898Z",
       "metadataQuality": {
         "level": "basic",
         "missing": [
@@ -20112,7 +20137,7 @@
       "format": null,
       "edition": null,
       "addedAt": null,
-      "detailCheckedAt": "2026-12-02T13:26:10.830Z",
+      "detailCheckedAt": "2026-12-03T17:42:38.898Z",
       "metadataQuality": {
         "level": "basic",
         "missing": [
@@ -20627,7 +20652,7 @@
       "format": null,
       "edition": null,
       "addedAt": null,
-      "detailCheckedAt": "2026-12-02T13:26:10.830Z",
+      "detailCheckedAt": "2026-12-03T17:42:38.898Z",
       "metadataQuality": {
         "level": "basic",
         "missing": [
@@ -23197,7 +23222,7 @@
       "format": null,
       "edition": null,
       "addedAt": null,
-      "detailCheckedAt": "2026-12-02T13:26:10.830Z",
+      "detailCheckedAt": "2026-12-03T17:42:38.898Z",
       "metadataQuality": {
         "level": "basic",
         "missing": [
@@ -23533,7 +23558,7 @@
       "format": null,
       "edition": "Bobo Integral",
       "addedAt": null,
-      "detailCheckedAt": "2026-12-02T13:26:10.830Z",
+      "detailCheckedAt": "2026-12-03T17:42:38.898Z",
       "metadataQuality": {
         "level": "partial",
         "missing": [
@@ -27355,7 +27380,7 @@
       "format": null,
       "edition": "Fikasound",
       "addedAt": null,
-      "detailCheckedAt": "2026-12-02T13:26:10.830Z",
+      "detailCheckedAt": "2026-12-03T17:42:38.898Z",
       "metadataQuality": {
         "level": "partial",
         "missing": [
@@ -29897,7 +29922,7 @@
       "format": null,
       "edition": "Bobo Integral",
       "addedAt": null,
-      "detailCheckedAt": "2026-12-02T13:26:10.830Z",
+      "detailCheckedAt": "2026-12-03T17:42:38.898Z",
       "metadataQuality": {
         "level": "partial",
         "missing": [
@@ -31308,7 +31333,7 @@
       "format": null,
       "edition": "Bobo Integral",
       "addedAt": null,
-      "detailCheckedAt": "2026-12-02T13:26:10.830Z",
+      "detailCheckedAt": "2026-12-03T17:42:38.898Z",
       "metadataQuality": {
         "level": "partial",
         "missing": [
@@ -31333,7 +31358,7 @@
       "format": null,
       "edition": null,
       "addedAt": null,
-      "detailCheckedAt": "2026-12-02T13:26:10.830Z",
+      "detailCheckedAt": "2026-12-03T17:42:38.898Z",
       "metadataQuality": {
         "level": "partial",
         "missing": [
@@ -32297,7 +32322,7 @@
       "format": null,
       "edition": "Bobo Integral",
       "addedAt": null,
-      "detailCheckedAt": "2026-12-02T13:26:10.830Z",
+      "detailCheckedAt": "2026-12-03T17:42:38.898Z",
       "metadataQuality": {
         "level": "partial",
         "missing": [
@@ -33464,7 +33489,7 @@
       "format": null,
       "edition": "El Genio Equivocado",
       "addedAt": null,
-      "detailCheckedAt": "2026-12-02T13:26:10.830Z",
+      "detailCheckedAt": "2026-12-03T17:42:38.898Z",
       "metadataQuality": {
         "level": "partial",
         "missing": [
@@ -35714,7 +35739,7 @@
       "format": null,
       "edition": null,
       "addedAt": null,
-      "detailCheckedAt": "2026-12-02T13:26:10.830Z",
+      "detailCheckedAt": "2026-12-03T17:42:38.898Z",
       "metadataQuality": {
         "level": "basic",
         "missing": [
@@ -38480,7 +38505,7 @@
       "format": null,
       "edition": null,
       "addedAt": null,
-      "detailCheckedAt": "2026-12-02T13:26:10.830Z",
+      "detailCheckedAt": "2026-12-03T17:42:38.898Z",
       "metadataQuality": {
         "level": "basic",
         "missing": [
@@ -39751,7 +39776,7 @@
       "format": null,
       "edition": null,
       "addedAt": null,
-      "detailCheckedAt": "2026-12-02T13:26:10.830Z",
+      "detailCheckedAt": "2026-12-03T17:42:38.898Z",
       "metadataQuality": {
         "level": "basic",
         "missing": [
@@ -39776,7 +39801,7 @@
       "format": null,
       "edition": null,
       "addedAt": null,
-      "detailCheckedAt": "2026-12-02T13:26:10.830Z",
+      "detailCheckedAt": "2026-12-03T17:42:38.898Z",
       "metadataQuality": {
         "level": "basic",
         "missing": [
@@ -39801,7 +39826,7 @@
       "format": null,
       "edition": "No Aloha Records",
       "addedAt": null,
-      "detailCheckedAt": "2026-12-02T13:26:10.830Z",
+      "detailCheckedAt": "2026-12-03T17:42:38.898Z",
       "metadataQuality": {
         "level": "partial",
         "missing": [
@@ -46412,7 +46437,7 @@
       "format": null,
       "edition": null,
       "addedAt": null,
-      "detailCheckedAt": "2026-12-02T13:26:10.830Z",
+      "detailCheckedAt": "2026-12-03T17:42:38.898Z",
       "metadataQuality": {
         "level": "basic",
         "missing": [
@@ -49237,7 +49262,7 @@
       "format": null,
       "edition": null,
       "addedAt": null,
-      "detailCheckedAt": "2026-12-02T13:26:10.830Z",
+      "detailCheckedAt": "2026-12-03T17:42:38.898Z",
       "metadataQuality": {
         "level": "basic",
         "missing": [
@@ -62117,7 +62142,7 @@
       "format": null,
       "edition": "Warner Bros. Records Inc.",
       "addedAt": null,
-      "detailCheckedAt": "2026-12-02T13:26:10.830Z",
+      "detailCheckedAt": "2026-12-03T17:42:38.898Z",
       "metadataQuality": {
         "level": "partial",
         "missing": [
@@ -66942,7 +66967,7 @@
       "format": null,
       "edition": null,
       "addedAt": null,
-      "detailCheckedAt": "2026-12-02T13:26:10.830Z",
+      "detailCheckedAt": "2026-12-03T17:42:38.898Z",
       "metadataQuality": {
         "level": "basic",
         "missing": [
@@ -69259,7 +69284,7 @@
       "format": null,
       "edition": null,
       "addedAt": null,
-      "detailCheckedAt": "2026-12-02T13:26:10.830Z",
+      "detailCheckedAt": "2026-12-03T17:42:38.898Z",
       "metadataQuality": {
         "level": "basic",
         "missing": [
@@ -69443,7 +69468,7 @@
       "format": null,
       "edition": null,
       "addedAt": null,
-      "detailCheckedAt": "2026-12-02T13:26:10.830Z",
+      "detailCheckedAt": "2026-12-03T17:42:38.898Z",
       "metadataQuality": {
         "level": "basic",
         "missing": [
@@ -70586,7 +70611,7 @@
       "format": null,
       "edition": null,
       "addedAt": null,
-      "detailCheckedAt": "2026-12-02T13:26:10.830Z",
+      "detailCheckedAt": "2026-12-03T17:42:38.898Z",
       "metadataQuality": {
         "level": "basic",
         "missing": [
@@ -72726,7 +72751,7 @@
       "format": null,
       "edition": null,
       "addedAt": null,
-      "detailCheckedAt": "2026-12-02T13:26:10.830Z",
+      "detailCheckedAt": "2026-12-03T17:42:38.898Z",
       "metadataQuality": {
         "level": "basic",
         "missing": [
@@ -72751,7 +72776,7 @@
       "format": null,
       "edition": null,
       "addedAt": null,
-      "detailCheckedAt": "2026-12-02T13:26:10.830Z",
+      "detailCheckedAt": "2026-12-03T17:42:38.898Z",
       "metadataQuality": {
         "level": "basic",
         "missing": [
@@ -74504,7 +74529,7 @@
       "format": null,
       "edition": null,
       "addedAt": null,
-      "detailCheckedAt": "2026-12-02T13:26:10.830Z",
+      "detailCheckedAt": "2026-12-03T17:42:38.898Z",
       "metadataQuality": {
         "level": "basic",
         "missing": [
@@ -74554,7 +74579,7 @@
       "format": null,
       "edition": null,
       "addedAt": null,
-      "detailCheckedAt": "2026-12-02T13:26:10.830Z",
+      "detailCheckedAt": "2026-12-03T17:42:38.898Z",
       "metadataQuality": {
         "level": "basic",
         "missing": [
@@ -74969,7 +74994,7 @@
       "format": null,
       "edition": null,
       "addedAt": null,
-      "detailCheckedAt": "2026-12-02T13:26:10.830Z",
+      "detailCheckedAt": "2026-12-03T17:42:38.898Z",
       "metadataQuality": {
         "level": "basic",
         "missing": [
@@ -75274,7 +75299,7 @@
       "format": null,
       "edition": null,
       "addedAt": null,
-      "detailCheckedAt": "2026-12-02T13:26:10.830Z",
+      "detailCheckedAt": "2026-12-03T17:42:38.898Z",
       "metadataQuality": {
         "level": "basic",
         "missing": [
@@ -75524,7 +75549,7 @@
       "format": null,
       "edition": null,
       "addedAt": null,
-      "detailCheckedAt": "2026-12-02T13:26:10.830Z",
+      "detailCheckedAt": "2026-12-03T17:42:38.898Z",
       "metadataQuality": {
         "level": "basic",
         "missing": [
@@ -75650,7 +75675,7 @@
       "format": null,
       "edition": null,
       "addedAt": null,
-      "detailCheckedAt": "2026-12-02T13:26:10.830Z",
+      "detailCheckedAt": "2026-12-03T17:42:38.898Z",
       "metadataQuality": {
         "level": "basic",
         "missing": [
@@ -75750,7 +75775,7 @@
       "format": null,
       "edition": null,
       "addedAt": null,
-      "detailCheckedAt": "2026-12-02T13:26:10.830Z",
+      "detailCheckedAt": "2026-12-03T17:42:38.898Z",
       "metadataQuality": {
         "level": "basic",
         "missing": [
@@ -75775,7 +75800,7 @@
       "format": null,
       "edition": null,
       "addedAt": null,
-      "detailCheckedAt": "2026-12-02T13:26:10.830Z",
+      "detailCheckedAt": "2026-12-03T17:42:38.898Z",
       "metadataQuality": {
         "level": "basic",
         "missing": [
@@ -75849,7 +75874,7 @@
       "format": null,
       "edition": null,
       "addedAt": null,
-      "detailCheckedAt": "2026-12-02T13:26:10.830Z",
+      "detailCheckedAt": "2026-12-03T17:42:38.898Z",
       "metadataQuality": {
         "level": "basic",
         "missing": [
@@ -76040,7 +76065,7 @@
       "format": null,
       "edition": null,
       "addedAt": null,
-      "detailCheckedAt": "2026-12-02T13:26:10.830Z",
+      "detailCheckedAt": "2026-12-03T17:42:38.898Z",
       "metadataQuality": {
         "level": "basic",
         "missing": [
@@ -76287,7 +76312,7 @@
       "format": null,
       "edition": null,
       "addedAt": null,
-      "detailCheckedAt": "2026-12-02T13:26:10.830Z",
+      "detailCheckedAt": "2026-12-03T17:42:38.898Z",
       "metadataQuality": {
         "level": "basic",
         "missing": [
@@ -76943,7 +76968,7 @@
       "format": null,
       "edition": null,
       "addedAt": null,
-      "detailCheckedAt": "2026-12-02T13:26:10.830Z",
+      "detailCheckedAt": "2026-12-03T17:42:38.898Z",
       "metadataQuality": {
         "level": "basic",
         "missing": [
@@ -77119,7 +77144,7 @@
       "format": null,
       "edition": null,
       "addedAt": null,
-      "detailCheckedAt": "2026-12-02T13:26:10.830Z",
+      "detailCheckedAt": "2026-12-03T17:42:38.898Z",
       "metadataQuality": {
         "level": "basic",
         "missing": [
@@ -77300,7 +77325,7 @@
       "format": null,
       "edition": null,
       "addedAt": null,
-      "detailCheckedAt": "2026-12-02T13:26:10.830Z",
+      "detailCheckedAt": "2026-12-03T17:42:38.898Z",
       "metadataQuality": {
         "level": "basic",
         "missing": [
@@ -77353,7 +77378,7 @@
       "format": null,
       "edition": null,
       "addedAt": null,
-      "detailCheckedAt": "2026-12-02T13:26:10.830Z",
+      "detailCheckedAt": "2026-12-03T17:42:38.898Z",
       "metadataQuality": {
         "level": "basic",
         "missing": [
@@ -77404,7 +77429,7 @@
       "format": null,
       "edition": null,
       "addedAt": null,
-      "detailCheckedAt": "2026-12-02T13:26:10.830Z",
+      "detailCheckedAt": "2026-12-03T17:42:38.898Z",
       "metadataQuality": {
         "level": "basic",
         "missing": [
@@ -77429,7 +77454,7 @@
       "format": null,
       "edition": null,
       "addedAt": null,
-      "detailCheckedAt": "2026-12-02T13:26:10.830Z",
+      "detailCheckedAt": "2026-12-03T17:42:38.898Z",
       "metadataQuality": {
         "level": "basic",
         "missing": [
@@ -77626,7 +77651,7 @@
       "format": null,
       "edition": null,
       "addedAt": null,
-      "detailCheckedAt": "2026-12-02T13:26:10.830Z",
+      "detailCheckedAt": "2026-12-03T17:42:38.898Z",
       "metadataQuality": {
         "level": "basic",
         "missing": [
@@ -77753,7 +77778,7 @@
       "format": null,
       "edition": null,
       "addedAt": null,
-      "detailCheckedAt": "2026-12-02T13:26:10.830Z",
+      "detailCheckedAt": "2026-12-03T17:42:38.898Z",
       "metadataQuality": {
         "level": "basic",
         "missing": [
@@ -78151,7 +78176,7 @@
       "format": null,
       "edition": null,
       "addedAt": null,
-      "detailCheckedAt": "2026-12-02T13:26:10.830Z",
+      "detailCheckedAt": "2026-12-03T17:42:38.898Z",
       "metadataQuality": {
         "level": "basic",
         "missing": [
@@ -78200,7 +78225,7 @@
       "format": null,
       "edition": null,
       "addedAt": null,
-      "detailCheckedAt": "2026-12-02T13:26:10.830Z",
+      "detailCheckedAt": "2026-12-03T17:42:38.898Z",
       "metadataQuality": {
         "level": "basic",
         "missing": [
@@ -78505,7 +78530,7 @@
       "format": null,
       "edition": null,
       "addedAt": null,
-      "detailCheckedAt": "2026-12-02T13:26:10.830Z",
+      "detailCheckedAt": "2026-12-03T17:42:38.898Z",
       "metadataQuality": {
         "level": "basic",
         "missing": [
@@ -78634,7 +78659,7 @@
       "format": null,
       "edition": null,
       "addedAt": null,
-      "detailCheckedAt": "2026-12-02T13:26:10.830Z",
+      "detailCheckedAt": "2026-12-03T17:42:38.898Z",
       "metadataQuality": {
         "level": "basic",
         "missing": [
@@ -78941,7 +78966,7 @@
       "format": null,
       "edition": null,
       "addedAt": null,
-      "detailCheckedAt": "2026-12-02T13:26:10.830Z",
+      "detailCheckedAt": "2026-12-03T17:42:38.898Z",
       "metadataQuality": {
         "level": "basic",
         "missing": [
@@ -79349,7 +79374,7 @@
       "format": null,
       "edition": null,
       "addedAt": null,
-      "detailCheckedAt": "2026-12-02T13:26:10.830Z",
+      "detailCheckedAt": "2026-12-03T17:42:38.898Z",
       "metadataQuality": {
         "level": "basic",
         "missing": [
@@ -79720,7 +79745,7 @@
       "format": null,
       "edition": null,
       "addedAt": null,
-      "detailCheckedAt": "2026-12-02T13:26:10.830Z",
+      "detailCheckedAt": "2026-12-03T17:42:38.898Z",
       "metadataQuality": {
         "level": "basic",
         "missing": [
@@ -79818,7 +79843,7 @@
       "format": null,
       "edition": "Elefant",
       "addedAt": null,
-      "detailCheckedAt": "2026-12-02T13:26:10.830Z",
+      "detailCheckedAt": "2026-12-03T17:42:38.898Z",
       "metadataQuality": {
         "level": "partial",
         "missing": [
@@ -79942,7 +79967,7 @@
       "format": null,
       "edition": null,
       "addedAt": null,
-      "detailCheckedAt": "2026-12-02T13:26:10.830Z",
+      "detailCheckedAt": "2026-12-03T17:42:38.898Z",
       "metadataQuality": {
         "level": "basic",
         "missing": [
@@ -79967,7 +79992,7 @@
       "format": null,
       "edition": null,
       "addedAt": null,
-      "detailCheckedAt": "2026-12-02T13:26:10.830Z",
+      "detailCheckedAt": "2026-12-03T17:42:38.898Z",
       "metadataQuality": {
         "level": "basic",
         "missing": [
@@ -80369,7 +80394,7 @@
       "format": null,
       "edition": null,
       "addedAt": null,
-      "detailCheckedAt": "2026-12-02T13:26:10.830Z",
+      "detailCheckedAt": "2026-12-03T17:42:38.898Z",
       "metadataQuality": {
         "level": "basic",
         "missing": [
@@ -81274,7 +81299,7 @@
       "format": null,
       "edition": null,
       "addedAt": null,
-      "detailCheckedAt": "2026-12-02T13:26:10.830Z",
+      "detailCheckedAt": "2026-12-03T17:42:38.898Z",
       "metadataQuality": {
         "level": "basic",
         "missing": [
@@ -81620,7 +81645,7 @@
       "format": null,
       "edition": null,
       "addedAt": null,
-      "detailCheckedAt": "2026-12-02T13:26:10.830Z",
+      "detailCheckedAt": "2026-12-03T17:42:38.898Z",
       "metadataQuality": {
         "level": "basic",
         "missing": [
@@ -82140,7 +82165,7 @@
       "format": null,
       "edition": null,
       "addedAt": null,
-      "detailCheckedAt": "2026-12-02T13:26:10.830Z",
+      "detailCheckedAt": "2026-12-03T17:42:38.898Z",
       "metadataQuality": {
         "level": "basic",
         "missing": [
@@ -82213,7 +82238,7 @@
       "format": null,
       "edition": null,
       "addedAt": null,
-      "detailCheckedAt": "2026-12-02T13:26:10.830Z",
+      "detailCheckedAt": "2026-12-03T17:42:38.898Z",
       "metadataQuality": {
         "level": "basic",
         "missing": [
@@ -82564,7 +82589,7 @@
       "format": null,
       "edition": null,
       "addedAt": null,
-      "detailCheckedAt": "2026-12-02T13:26:10.830Z",
+      "detailCheckedAt": "2026-12-03T17:42:38.898Z",
       "metadataQuality": {
         "level": "basic",
         "missing": [
@@ -82919,7 +82944,7 @@
       "format": null,
       "edition": null,
       "addedAt": null,
-      "detailCheckedAt": "2026-12-02T13:26:10.830Z",
+      "detailCheckedAt": "2026-12-03T17:42:38.898Z",
       "metadataQuality": {
         "level": "basic",
         "missing": [
@@ -83775,7 +83800,7 @@
       "format": null,
       "edition": null,
       "addedAt": null,
-      "detailCheckedAt": "2026-12-02T13:26:10.830Z",
+      "detailCheckedAt": "2026-12-03T17:42:38.898Z",
       "metadataQuality": {
         "level": "basic",
         "missing": [
@@ -84027,7 +84052,7 @@
       "format": null,
       "edition": null,
       "addedAt": null,
-      "detailCheckedAt": "2026-12-02T13:26:10.830Z",
+      "detailCheckedAt": "2026-12-03T17:42:38.898Z",
       "metadataQuality": {
         "level": "basic",
         "missing": [
@@ -84532,7 +84557,7 @@
       "format": null,
       "edition": null,
       "addedAt": null,
-      "detailCheckedAt": "2026-12-02T13:26:10.830Z",
+      "detailCheckedAt": "2026-12-03T17:42:38.898Z",
       "metadataQuality": {
         "level": "basic",
         "missing": [
@@ -84640,7 +84665,7 @@
       "format": null,
       "edition": null,
       "addedAt": null,
-      "detailCheckedAt": "2026-12-02T13:26:10.830Z",
+      "detailCheckedAt": "2026-12-03T17:42:38.898Z",
       "metadataQuality": {
         "level": "basic",
         "missing": [
@@ -87107,7 +87132,7 @@
       "format": null,
       "edition": null,
       "addedAt": null,
-      "detailCheckedAt": "2026-12-02T13:26:10.830Z",
+      "detailCheckedAt": "2026-12-03T17:42:38.898Z",
       "metadataQuality": {
         "level": "basic",
         "missing": [
@@ -87158,7 +87183,7 @@
       "format": null,
       "edition": null,
       "addedAt": null,
-      "detailCheckedAt": "2026-12-02T13:26:10.830Z",
+      "detailCheckedAt": "2026-12-03T17:42:38.898Z",
       "metadataQuality": {
         "level": "basic",
         "missing": [
@@ -87183,7 +87208,7 @@
       "format": null,
       "edition": null,
       "addedAt": null,
-      "detailCheckedAt": "2026-12-02T13:26:10.830Z",
+      "detailCheckedAt": "2026-12-03T17:42:38.898Z",
       "metadataQuality": {
         "level": "basic",
         "missing": [
@@ -88745,7 +88770,7 @@
       "format": null,
       "edition": "Lovemonk",
       "addedAt": null,
-      "detailCheckedAt": "2026-12-02T13:26:10.830Z",
+      "detailCheckedAt": "2026-12-03T17:42:38.898Z",
       "metadataQuality": {
         "level": "partial",
         "missing": [
@@ -92121,7 +92146,7 @@
       "title": "The Name Of This Band Is Talking Heads",
       "artist": "Talking Heads",
       "year": "2004",
-      "cover": "https://clzmusic.r.sizr.io/core/covers/md/2x/c2/c2_3015593_0_TheNameOfThisBandIsTalkingHead.jpg",
+      "cover": "https://clzmusic.r.sizr.io/core/covers/md/2x/ee/ee_3015593_0_TheNameOfThisBandIsTalkingHead.jpg",
       "genres": [
         "Rock"
       ],
@@ -114545,7 +114570,7 @@
       "title": "Songs for Drella",
       "artist": "Lou Reed / John Cale",
       "year": "1990",
-      "cover": "https://clzmusic.r.sizr.io/core/covers/md/2x/ac/ac_3444802_0_SongsForDrella.jpg",
+      "cover": "https://clzmusic.r.sizr.io/core/covers/md/2x/35/35_3444802_0_SongsForDrella.jpg",
       "genres": [
         "Pop/Rock"
       ],
@@ -136461,11 +136486,11 @@
     "genres": [
       {
         "name": "Rock",
-        "count": 2542
+        "count": 2543
       },
       {
         "name": "Pop",
-        "count": 1655
+        "count": 1656
       },
       {
         "name": "Indie Rock",
@@ -138956,7 +138981,7 @@
     "formats": [
       {
         "name": "CD",
-        "count": 2627
+        "count": 2628
       },
       {
         "name": "Vinyl",
@@ -139006,7 +139031,7 @@
       },
       {
         "name": "2020s",
-        "count": 1237
+        "count": 1238
       },
       {
         "name": "2000s",
@@ -139043,7 +139068,7 @@
     ],
     "metadataQuality": {
       "basic": 58,
-      "partial": 5240,
+      "partial": 5241,
       "enriched": 0
     }
   }
